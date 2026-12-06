@@ -145,12 +145,12 @@ If the draw deck becomes empty at any point during the turn, finish the turn and
 
 | Token | Effect |
 |---|---|
-| <img src="docs/media/tokens/stashTrash_token.webp" width="120" alt="Stash Trash token"><br>**Stash Trash** | Choose one: draw 1 card, or stash 1 card from your hand face-down. |
-| <img src="docs/media/tokens/doubleStash_token.webp" width="120" alt="Double Stash token"><br>**Double Stash** | Stash up to 2 cards from your hand face-down. You may stash fewer, including none. |
-| <img src="docs/media/tokens/doubleTrash_token.webp" width="120" alt="Double Trash token"><br>**Double Trash** | Draw 2 cards. |
-| <img src="docs/media/tokens/bandit_token.webp" width="120" alt="Bandit token"><br>**Bandit** | Draw 1 card face-up and add it to your hand. Then each opponent in clockwise order may stash a matching card from their hand face-up. Every opponent who does lets you draw 1 more card. |
-| <img src="docs/media/tokens/steal_token.webp" width="120" alt="Steal token"><br>**Steal** | Choose an opponent with at least one card in their hand and try to steal one. The victim may pass, play Doggo, or play Kitteh. See [Stealing in detail](#stealing-in-detail). |
-| <img src="docs/media/tokens/recycle_token.webp" width="120" alt="Recycle token"><br>**Recycle** | Swap this token for a token type you have not collected this turn, then resolve that token later in the same token phase. You cannot recycle into another Recycle. |
+| <img src="media/tokens/stashTrash_token.webp" width="120" alt="Stash Trash token"><br>**Stash Trash** | Choose one: draw 1 card, or stash 1 card from your hand face-down. |
+| <img src="media/tokens/doubleStash_token.webp" width="120" alt="Double Stash token"><br>**Double Stash** | Stash up to 2 cards from your hand face-down. You may stash fewer, including none. |
+| <img src="media/tokens/doubleTrash_token.webp" width="120" alt="Double Trash token"><br>**Double Trash** | Draw 2 cards. |
+| <img src="media/tokens/bandit_token.webp" width="120" alt="Bandit token"><br>**Bandit** | Draw 1 card face-up and add it to your hand. Then each opponent in clockwise order may stash a matching card from their hand face-up. Every opponent who does lets you draw 1 more card. |
+| <img src="media/tokens/steal_token.webp" width="120" alt="Steal token"><br>**Steal** | Choose an opponent with at least one card in their hand and try to steal one. The victim may pass, play Doggo, or play Kitteh. See [Stealing in detail](#stealing-in-detail). |
+| <img src="media/tokens/recycle_token.webp" width="120" alt="Recycle token"><br>**Recycle** | Swap this token for a token type you have not collected this turn, then resolve that token later in the same token phase. You cannot recycle into another Recycle. |
 
 ### Token notes
 
@@ -166,14 +166,14 @@ Cards in your hand give you extra options. Playing a card discards it, so a card
 
 | Card | When you can play it | Effect |
 |---|---|---|
-| <img src="docs/media/cards/shiny.webp" width="120" alt="Shiny card"><br>**Shiny** | Your turn, while rolling or resolving tokens (not while busted) | Start a steal against an opponent's stash. If the victim lets it happen, pick one card and add it to your hand. |
-| <img src="docs/media/cards/feesh.webp" width="120" alt="Feesh card"><br>**Feesh** | Your turn, while rolling or resolving tokens (not while busted) | Take any one card from the discard pile and add it to your hand. |
-| <img src="docs/media/cards/nanners.webp" width="120" alt="Nanners card"><br>**Nanners** | Only while busted | Clear the bust and stop safely. Your collected tokens are kept and resolved. |
-| <img src="docs/media/cards/blammo.webp" width="120" alt="Blammo card"><br>**Blammo** | Only while busted | Clear the bust, but you must roll again. |
-| <img src="docs/media/cards/yumYum.webp" width="120" alt="Yum Yum card"><br>**Yum Yum** | Only during an opponent's Yum Yum window | Force that opponent to roll again. |
-| <img src="docs/media/cards/mmmPie.webp" width="120" alt="MmmPie card"><br>**MmmPie** | During your token phase | Resolve the token you are working on one extra time. |
-| <img src="docs/media/cards/kitteh.webp" width="120" alt="Kitteh card"><br>**Kitteh** | Only when you are the victim of a steal | Swap roles: you become the thief and steal from the original thief. |
-| <img src="docs/media/cards/doggo.webp" width="120" alt="Doggo card"><br>**Doggo** | Only when you are the victim of a steal | Block the steal and draw 2 cards. |
+| <img src="media/cards/shiny.webp" width="120" alt="Shiny card"><br>**Shiny** | Your turn, while rolling or resolving tokens (not while busted) | Start a steal against an opponent's stash. If the victim lets it happen, pick one card and add it to your hand. |
+| <img src="media/cards/feesh.webp" width="120" alt="Feesh card"><br>**Feesh** | Your turn, while rolling or resolving tokens (not while busted) | Take any one card from the discard pile and add it to your hand. |
+| <img src="media/cards/nanners.webp" width="120" alt="Nanners card"><br>**Nanners** | Only while busted | Clear the bust and stop safely. Your collected tokens are kept and resolved. |
+| <img src="media/cards/blammo.webp" width="120" alt="Blammo card"><br>**Blammo** | Only while busted | Clear the bust, but you must roll again. |
+| <img src="media/cards/yumYum.webp" width="120" alt="Yum Yum card"><br>**Yum Yum** | Only during an opponent's Yum Yum window | Force that opponent to roll again. |
+| <img src="media/cards/mmmPie.webp" width="120" alt="MmmPie card"><br>**MmmPie** | During your token phase | Resolve the token you are working on one extra time. |
+| <img src="media/cards/kitteh.webp" width="120" alt="Kitteh card"><br>**Kitteh** | Only when you are the victim of a steal | Swap roles: you become the thief and steal from the original thief. |
+| <img src="media/cards/doggo.webp" width="120" alt="Doggo card"><br>**Doggo** | Only when you are the victim of a steal | Block the steal and draw 2 cards. |
 
 ### Card notes
 
