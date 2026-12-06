@@ -4,20 +4,17 @@ A real-time multiplayer card game: a .NET 10 game engine, an ASP.NET Core REST +
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td align="center" width="70%">
-      <img src="docs/media/monitor-dark-theme.webp" width="720" alt="TrashAnimal desktop UI in dark theme">
-      <br>
-      <sub><b>Desktop</b> — dark theme</sub>
-    </td>
-    <td align="center" width="30%">
-      <img src="docs/media/mobile-light-theme.webp" width="320" alt="TrashAnimal mobile UI in light theme">
-      <br>
-      <sub><b>Mobile</b> — light theme</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/media/mobile-light-theme.webp" width="320" alt="TrashAnimal mobile UI in light theme">
+  <br>
+  <sub><b>Mobile</b> — light theme</sub>
+</p>
+
+<p align="center">
+  <img src="docs/media/monitor-dark-theme.webp" width="720" alt="TrashAnimal desktop UI in dark theme">
+  <br>
+  <sub><b>Desktop</b> — dark theme</sub>
+</p>
 
 ## How to play
 
