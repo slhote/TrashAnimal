@@ -5,7 +5,7 @@ A real-time multiplayer card game: a .NET 10 game engine, an ASP.NET Core REST +
 ## Screenshots
 
 <p align="center">
-  <img src="docs/media/mobile-light-theme.webp" width="320" alt="TrashAnimal mobile UI in light theme">
+  <img src="docs/media/mobile-light-theme.webp" width="560" alt="TrashAnimal mobile UI in light theme">
   <br>
   <sub><b>Mobile</b> — light theme</sub>
 </p>
