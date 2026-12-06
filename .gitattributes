@@ -1,0 +1,4 @@
+# Normalize text files to LF in the repository and in the working tree.
+# This avoids CRLF/LF churn when Windows tools, editors, and agents write files,
+# while `text=auto` keeps binaries (.png, .webp, .zip, etc.) untouched.
+* text=auto eol=lf

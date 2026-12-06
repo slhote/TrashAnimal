@@ -11,6 +11,9 @@
 *.sln.docstates
 *.env
 
+# SonarQube
+.sonarqube/*
+
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 
