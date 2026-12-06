@@ -18,7 +18,7 @@ A real-time multiplayer card game: a .NET 10 game engine, an ASP.NET Core REST +
 
 ## How to play
 
-New to TrashAnimal? [HOW_TO_PLAY.md](HOW_TO_PLAY.md) walks through creating or joining a lobby, taking a turn, every token and card, scoring, and how to read the game board.
+New to TrashAnimal? [HOW_TO_PLAY.md](docs/HOW_TO_PLAY.md) walks through creating or joining a lobby, taking a turn, every token and card, scoring, and how to read the game board.
 
 ## What's inside
 
@@ -57,4 +57,4 @@ npm --prefix TrashAnimal.Web run test:run
 
 ## Documentation
 
-- [HOW_TO_PLAY.md](HOW_TO_PLAY.md) — player-facing rules and game-board guide
+- [HOW_TO_PLAY.md](docs/HOW_TO_PLAY.md) — player-facing rules and game-board guide
